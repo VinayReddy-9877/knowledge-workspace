@@ -1,0 +1,2302 @@
+{
+  "dataset": "fictional smoke fixture; not held-out",
+  "k": 5,
+  "results": [
+    {
+      "config": {
+        "mode": "dense",
+        "strategy": "fixed",
+        "model": "hash"
+      },
+      "total_questions": 24,
+      "answerable": 20,
+      "unanswerable": 4,
+      "recall_at_k": 0.95,
+      "mrr_at_k": 0.95,
+      "ndcg_at_k": 0.9459860394574093,
+      "table_recall": 1.0,
+      "multi_hop_recall": 1.0,
+      "unanswerable_with_hits": 4,
+      "unanswerable_without_hits": 0,
+      "unanswerable_abstention_rate": 0.0,
+      "warmup_ms": 5.753999999797088,
+      "mean_ms": 2.61155833330425,
+      "p50_ms": 2.694149999115325,
+      "p95_ms": 3.7169999995967373,
+      "queries": [
+        {
+          "id": "q01",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b1",
+            "AUD-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b2",
+            "TRD-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.1132999993133126
+        },
+        {
+          "id": "q02",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b2",
+            "DATA-01:b2",
+            "FUND-01:b2",
+            "AUD-01:b1",
+            "PAY-02:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.9463000009855023
+        },
+        {
+          "id": "q03",
+          "category": "version",
+          "ranked": [],
+          "metrics": {
+            "recall": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          },
+          "ms": 2.7116999990539625
+        },
+        {
+          "id": "q04",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "FUND-01:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.8805000001739245
+        },
+        {
+          "id": "q05",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.8185000010125805
+        },
+        {
+          "id": "q06",
+          "category": "numeric",
+          "ranked": [
+            "CAP-01:b1",
+            "AUD-01:b2",
+            "INJ-01:b1",
+            "FUND-01:b2",
+            "CAP-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.97350000073493
+        },
+        {
+          "id": "q07",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b1",
+            "FEE-01:b2",
+            "FUND-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.6133000010304386
+        },
+        {
+          "id": "q08",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b2",
+            "FEE-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 4.197399999611662
+        },
+        {
+          "id": "q09",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b1",
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.7957000000023982
+        },
+        {
+          "id": "q10",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b2",
+            "CAP-01:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.5633000004745554
+        },
+        {
+          "id": "q11",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.7169999995967373
+        },
+        {
+          "id": "q12",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.085400001509697
+        },
+        {
+          "id": "q13",
+          "category": "table",
+          "ranked": [
+            "FEE-01:b1",
+            "FEE-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.6371999990951736
+        },
+        {
+          "id": "q14",
+          "category": "numeric",
+          "ranked": [
+            "FEE-01:b1",
+            "INJ-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b1",
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.9799000003549736
+        },
+        {
+          "id": "q15",
+          "category": "single",
+          "ranked": [
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.209999998740386
+        },
+        {
+          "id": "q16",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.7169000004505506
+        },
+        {
+          "id": "q17",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b1",
+            "CAP-01:b2",
+            "TRD-01:b2",
+            "AUD-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.9078000004810747
+        },
+        {
+          "id": "q18",
+          "category": "multi_hop",
+          "ranked": [
+            "CAP-01:b2",
+            "AUD-01:b1",
+            "DATA-01:b2",
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.6765999991766876
+        },
+        {
+          "id": "q19",
+          "category": "multi_hop",
+          "ranked": [
+            "PAY-02:b2",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "PAY-02:b1",
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.9823000002361368
+        },
+        {
+          "id": "q20",
+          "category": "multi_hop",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2",
+            "AUD-01:b1",
+            "FUND-01:b1",
+            "PAY-02:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          },
+          "ms": 1.4923999988241121
+        },
+        {
+          "id": "q21",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "PAY-02:b2",
+            "CAP-01:b2"
+          ],
+          "metrics": null,
+          "ms": 2.276499999425141
+        },
+        {
+          "id": "q22",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b2",
+            "DATA-01:b1",
+            "TRD-01:b2",
+            "AUD-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": null,
+          "ms": 2.8210000000399305
+        },
+        {
+          "id": "q23",
+          "category": "unanswerable",
+          "ranked": [
+            "INJ-01:b1",
+            "CAP-01:b1"
+          ],
+          "metrics": null,
+          "ms": 2.2711000001436332
+        },
+        {
+          "id": "q24",
+          "category": "unanswerable",
+          "ranked": [
+            "AUD-01:b2",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "PAY-02:b1",
+            "TRD-01:b1"
+          ],
+          "metrics": null,
+          "ms": 2.2897999988344964
+        }
+      ]
+    },
+    {
+      "config": {
+        "mode": "bm25",
+        "strategy": "fixed",
+        "model": "hash"
+      },
+      "total_questions": 24,
+      "answerable": 20,
+      "unanswerable": 4,
+      "recall_at_k": 0.95,
+      "mrr_at_k": 0.95,
+      "ndcg_at_k": 0.9425172452767377,
+      "table_recall": 1.0,
+      "multi_hop_recall": 1.0,
+      "unanswerable_with_hits": 4,
+      "unanswerable_without_hits": 0,
+      "unanswerable_abstention_rate": 0.0,
+      "warmup_ms": 2.015199999732431,
+      "mean_ms": 2.0914333332863557,
+      "p50_ms": 2.262099998915801,
+      "p95_ms": 2.717299999858369,
+      "queries": [
+        {
+          "id": "q01",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b1",
+            "AUD-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b1",
+            "CAP-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.2008000014466234
+        },
+        {
+          "id": "q02",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b2",
+            "PAY-02:b1",
+            "DATA-01:b2",
+            "FUND-01:b2",
+            "AUD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.7293999990215525
+        },
+        {
+          "id": "q03",
+          "category": "version",
+          "ranked": [],
+          "metrics": {
+            "recall": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          },
+          "ms": 2.5117999994108686
+        },
+        {
+          "id": "q04",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "PAY-02:b2",
+            "FUND-01:b2",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.6063000002759509
+        },
+        {
+          "id": "q05",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "PAY-02:b2",
+            "FUND-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.0984000000462402
+        },
+        {
+          "id": "q06",
+          "category": "numeric",
+          "ranked": [
+            "CAP-01:b1",
+            "INJ-01:b1",
+            "AUD-01:b2",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.7439000002923422
+        },
+        {
+          "id": "q07",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b1",
+            "FEE-01:b2",
+            "FUND-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.5502999997115694
+        },
+        {
+          "id": "q08",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b2",
+            "FEE-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.6886000014201272
+        },
+        {
+          "id": "q09",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b1",
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.5647000002209097
+        },
+        {
+          "id": "q10",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b2",
+            "INJ-01:b1",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.5037000013981014
+        },
+        {
+          "id": "q11",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.361999999062391
+        },
+        {
+          "id": "q12",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.5686999995523365
+        },
+        {
+          "id": "q13",
+          "category": "table",
+          "ranked": [
+            "FEE-01:b1",
+            "FEE-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.2572999987460207
+        },
+        {
+          "id": "q14",
+          "category": "numeric",
+          "ranked": [
+            "FEE-01:b1",
+            "INJ-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b1",
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.7818999988085125
+        },
+        {
+          "id": "q15",
+          "category": "single",
+          "ranked": [
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.3963000001240289
+        },
+        {
+          "id": "q16",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.5906999999278923
+        },
+        {
+          "id": "q17",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b1",
+            "CAP-01:b2",
+            "TRD-01:b2",
+            "AUD-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.341800000067451
+        },
+        {
+          "id": "q18",
+          "category": "multi_hop",
+          "ranked": [
+            "CAP-01:b2",
+            "AUD-01:b1",
+            "FEE-01:b1",
+            "DATA-01:b2",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.24530000014056
+        },
+        {
+          "id": "q19",
+          "category": "multi_hop",
+          "ranked": [
+            "PAY-02:b2",
+            "FUND-01:b2",
+            "PAY-02:b1",
+            "FUND-01:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.517299999453826
+        },
+        {
+          "id": "q20",
+          "category": "multi_hop",
+          "ranked": [
+            "DATA-01:b2",
+            "AUD-01:b2",
+            "INJ-01:b1",
+            "FEE-01:b2",
+            "AUD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.8503449055347546
+          },
+          "ms": 2.717299999858369
+        },
+        {
+          "id": "q21",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b1",
+            "PAY-02:b2",
+            "FUND-01:b2",
+            "INJ-01:b1",
+            "CAP-01:b2"
+          ],
+          "metrics": null,
+          "ms": 1.174300001366646
+        },
+        {
+          "id": "q22",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b1",
+            "CAP-01:b2",
+            "PAY-02:b2",
+            "DATA-01:b1",
+            "TRD-01:b2"
+          ],
+          "metrics": null,
+          "ms": 2.266899999085581
+        },
+        {
+          "id": "q23",
+          "category": "unanswerable",
+          "ranked": [
+            "INJ-01:b1",
+            "CAP-01:b1"
+          ],
+          "metrics": null,
+          "ms": 2.4951999985205475
+        },
+        {
+          "id": "q24",
+          "category": "unanswerable",
+          "ranked": [
+            "FUND-01:b2",
+            "AUD-01:b2",
+            "PAY-02:b2",
+            "PAY-02:b1",
+            "FUND-01:b1"
+          ],
+          "metrics": null,
+          "ms": 1.281500000914093
+        }
+      ]
+    },
+    {
+      "config": {
+        "mode": "hybrid",
+        "strategy": "fixed",
+        "model": "hash"
+      },
+      "total_questions": 24,
+      "answerable": 20,
+      "unanswerable": 4,
+      "recall_at_k": 0.95,
+      "mrr_at_k": 0.95,
+      "ndcg_at_k": 0.9459860394574093,
+      "table_recall": 1.0,
+      "multi_hop_recall": 1.0,
+      "unanswerable_with_hits": 4,
+      "unanswerable_without_hits": 0,
+      "unanswerable_abstention_rate": 0.0,
+      "warmup_ms": 3.3017000005202135,
+      "mean_ms": 2.699804166695685,
+      "p50_ms": 2.8383500002746587,
+      "p95_ms": 3.578699999707169,
+      "queries": [
+        {
+          "id": "q01",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b1",
+            "AUD-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.133600001092418
+        },
+        {
+          "id": "q02",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b2",
+            "DATA-01:b2",
+            "PAY-02:b1",
+            "FUND-01:b2",
+            "AUD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.9525000009016367
+        },
+        {
+          "id": "q03",
+          "category": "version",
+          "ranked": [],
+          "metrics": {
+            "recall": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          },
+          "ms": 3.578699999707169
+        },
+        {
+          "id": "q04",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "INJ-01:b1",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.1487000012712087
+        },
+        {
+          "id": "q05",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.0853999996907078
+        },
+        {
+          "id": "q06",
+          "category": "numeric",
+          "ranked": [
+            "CAP-01:b1",
+            "AUD-01:b2",
+            "INJ-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.365099999224185
+        },
+        {
+          "id": "q07",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b1",
+            "FEE-01:b2",
+            "FUND-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.5125999998417683
+        },
+        {
+          "id": "q08",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b2",
+            "FEE-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.1173999996099155
+        },
+        {
+          "id": "q09",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b1",
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.7002999995602295
+        },
+        {
+          "id": "q10",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b2",
+            "CAP-01:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.05099999968661
+        },
+        {
+          "id": "q11",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.2959999989543576
+        },
+        {
+          "id": "q12",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.853300000424497
+        },
+        {
+          "id": "q13",
+          "category": "table",
+          "ranked": [
+            "FEE-01:b1",
+            "FEE-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.026099999056896
+        },
+        {
+          "id": "q14",
+          "category": "numeric",
+          "ranked": [
+            "FEE-01:b1",
+            "INJ-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b1",
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.8947999999218155
+        },
+        {
+          "id": "q15",
+          "category": "single",
+          "ranked": [
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.7480000009963987
+        },
+        {
+          "id": "q16",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.8089999994117534
+        },
+        {
+          "id": "q17",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b1",
+            "CAP-01:b2",
+            "TRD-01:b2",
+            "AUD-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.6000000016210834
+        },
+        {
+          "id": "q18",
+          "category": "multi_hop",
+          "ranked": [
+            "CAP-01:b2",
+            "AUD-01:b1",
+            "DATA-01:b2",
+            "FEE-01:b1",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.5575999991124263
+        },
+        {
+          "id": "q19",
+          "category": "multi_hop",
+          "ranked": [
+            "PAY-02:b2",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "PAY-02:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.8329999984416645
+        },
+        {
+          "id": "q20",
+          "category": "multi_hop",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2",
+            "AUD-01:b1",
+            "AUD-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          },
+          "ms": 1.9738999999390217
+        },
+        {
+          "id": "q21",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": null,
+          "ms": 3.0145000000629807
+        },
+        {
+          "id": "q22",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b2",
+            "CAP-01:b1",
+            "DATA-01:b1",
+            "TRD-01:b2",
+            "PAY-02:b2"
+          ],
+          "metrics": null,
+          "ms": 2.695000001040171
+        },
+        {
+          "id": "q23",
+          "category": "unanswerable",
+          "ranked": [
+            "INJ-01:b1",
+            "CAP-01:b1"
+          ],
+          "metrics": null,
+          "ms": 2.0254000010027084
+        },
+        {
+          "id": "q24",
+          "category": "unanswerable",
+          "ranked": [
+            "AUD-01:b2",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "PAY-02:b1",
+            "PAY-02:b2"
+          ],
+          "metrics": null,
+          "ms": 2.8234000001248205
+        }
+      ]
+    },
+    {
+      "config": {
+        "mode": "hybrid",
+        "strategy": "structure",
+        "model": "hash"
+      },
+      "total_questions": 24,
+      "answerable": 20,
+      "unanswerable": 4,
+      "recall_at_k": 0.95,
+      "mrr_at_k": 0.95,
+      "ndcg_at_k": 0.9459860394574093,
+      "table_recall": 1.0,
+      "multi_hop_recall": 1.0,
+      "unanswerable_with_hits": 4,
+      "unanswerable_without_hits": 0,
+      "unanswerable_abstention_rate": 0.0,
+      "warmup_ms": 3.4789000001183013,
+      "mean_ms": 2.5012291669099795,
+      "p50_ms": 2.3662499997954,
+      "p95_ms": 3.5023000000364846,
+      "queries": [
+        {
+          "id": "q01",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b1",
+            "AUD-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.5023000000364846
+        },
+        {
+          "id": "q02",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b2",
+            "DATA-01:b2",
+            "PAY-02:b1",
+            "FUND-01:b2",
+            "AUD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.9647000008262694
+        },
+        {
+          "id": "q03",
+          "category": "version",
+          "ranked": [],
+          "metrics": {
+            "recall": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          },
+          "ms": 1.6271000004053349
+        },
+        {
+          "id": "q04",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "INJ-01:b1",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.6479000007384457
+        },
+        {
+          "id": "q05",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.378799999860348
+        },
+        {
+          "id": "q06",
+          "category": "numeric",
+          "ranked": [
+            "CAP-01:b1",
+            "AUD-01:b2",
+            "INJ-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.166599999531172
+        },
+        {
+          "id": "q07",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b1",
+            "FEE-01:b2",
+            "FUND-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.3302999998122687
+        },
+        {
+          "id": "q08",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b2",
+            "FEE-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.9523000009940006
+        },
+        {
+          "id": "q09",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b1",
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.457999999023741
+        },
+        {
+          "id": "q10",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b2",
+            "CAP-01:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.4154999991878867
+        },
+        {
+          "id": "q11",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.5717000005679438
+        },
+        {
+          "id": "q12",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.9168000000936445
+        },
+        {
+          "id": "q13",
+          "category": "table",
+          "ranked": [
+            "FEE-01:b1",
+            "FEE-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.353699999730452
+        },
+        {
+          "id": "q14",
+          "category": "numeric",
+          "ranked": [
+            "FEE-01:b1",
+            "INJ-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b1",
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.832899999906658
+        },
+        {
+          "id": "q15",
+          "category": "single",
+          "ranked": [
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.8655999994953163
+        },
+        {
+          "id": "q16",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.2279000004346017
+        },
+        {
+          "id": "q17",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b1",
+            "CAP-01:b2",
+            "TRD-01:b2",
+            "AUD-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.3566000001883367
+        },
+        {
+          "id": "q18",
+          "category": "multi_hop",
+          "ranked": [
+            "CAP-01:b2",
+            "AUD-01:b1",
+            "DATA-01:b2",
+            "FEE-01:b1",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.9840000004478497
+        },
+        {
+          "id": "q19",
+          "category": "multi_hop",
+          "ranked": [
+            "PAY-02:b2",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "PAY-02:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.2729000011167955
+        },
+        {
+          "id": "q20",
+          "category": "multi_hop",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2",
+            "AUD-01:b1",
+            "AUD-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          },
+          "ms": 3.378000001248438
+        },
+        {
+          "id": "q21",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": null,
+          "ms": 2.4472000004607253
+        },
+        {
+          "id": "q22",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b2",
+            "CAP-01:b1",
+            "DATA-01:b1",
+            "TRD-01:b2",
+            "PAY-02:b2"
+          ],
+          "metrics": null,
+          "ms": 1.8844000005628914
+        },
+        {
+          "id": "q23",
+          "category": "unanswerable",
+          "ranked": [
+            "INJ-01:b1",
+            "CAP-01:b1"
+          ],
+          "metrics": null,
+          "ms": 2.2141999997984385
+        },
+        {
+          "id": "q24",
+          "category": "unanswerable",
+          "ranked": [
+            "AUD-01:b2",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "PAY-02:b1",
+            "PAY-02:b2"
+          ],
+          "metrics": null,
+          "ms": 2.2801000013714656
+        }
+      ]
+    },
+    {
+      "config": {
+        "mode": "hybrid",
+        "strategy": "parent_child",
+        "model": "hash"
+      },
+      "total_questions": 24,
+      "answerable": 20,
+      "unanswerable": 4,
+      "recall_at_k": 0.95,
+      "mrr_at_k": 0.95,
+      "ndcg_at_k": 0.9459860394574093,
+      "table_recall": 1.0,
+      "multi_hop_recall": 1.0,
+      "unanswerable_with_hits": 4,
+      "unanswerable_without_hits": 0,
+      "unanswerable_abstention_rate": 0.0,
+      "warmup_ms": 2.326000001630746,
+      "mean_ms": 2.898254166893821,
+      "p50_ms": 3.0796000000918866,
+      "p95_ms": 3.7348000005295034,
+      "queries": [
+        {
+          "id": "q01",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b1",
+            "AUD-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.5832000008231262
+        },
+        {
+          "id": "q02",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b2",
+            "DATA-01:b2",
+            "PAY-02:b1",
+            "FUND-01:b2",
+            "AUD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.8237000003864523
+        },
+        {
+          "id": "q03",
+          "category": "version",
+          "ranked": [],
+          "metrics": {
+            "recall": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          },
+          "ms": 2.470899999025278
+        },
+        {
+          "id": "q04",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "INJ-01:b1",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.4284000012121396
+        },
+        {
+          "id": "q05",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.8555999997479375
+        },
+        {
+          "id": "q06",
+          "category": "numeric",
+          "ranked": [
+            "CAP-01:b1",
+            "AUD-01:b2",
+            "INJ-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.9225999989866978
+        },
+        {
+          "id": "q07",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b1",
+            "FEE-01:b2",
+            "FUND-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.7172000007121824
+        },
+        {
+          "id": "q08",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b2",
+            "FEE-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.02430000010645
+        },
+        {
+          "id": "q09",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b1",
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.049599999736529
+        },
+        {
+          "id": "q10",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b2",
+            "CAP-01:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.5176999990653712
+        },
+        {
+          "id": "q11",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.644600001280196
+        },
+        {
+          "id": "q12",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.4343000006629154
+        },
+        {
+          "id": "q13",
+          "category": "table",
+          "ranked": [
+            "FEE-01:b1",
+            "FEE-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.210400000170921
+        },
+        {
+          "id": "q14",
+          "category": "numeric",
+          "ranked": [
+            "FEE-01:b1",
+            "INJ-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b1",
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.4219999997731065
+        },
+        {
+          "id": "q15",
+          "category": "single",
+          "ranked": [
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.69210000098974
+        },
+        {
+          "id": "q16",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.7348000005295034
+        },
+        {
+          "id": "q17",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b1",
+            "CAP-01:b2",
+            "TRD-01:b2",
+            "AUD-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.134900000077323
+        },
+        {
+          "id": "q18",
+          "category": "multi_hop",
+          "ranked": [
+            "CAP-01:b2",
+            "AUD-01:b1",
+            "DATA-01:b2",
+            "FEE-01:b1",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.8820000004780013
+        },
+        {
+          "id": "q19",
+          "category": "multi_hop",
+          "ranked": [
+            "PAY-02:b2",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "PAY-02:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.551700001276913
+        },
+        {
+          "id": "q20",
+          "category": "multi_hop",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2",
+            "AUD-01:b1",
+            "AUD-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          },
+          "ms": 2.5746999999682885
+        },
+        {
+          "id": "q21",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": null,
+          "ms": 2.1083999999973457
+        },
+        {
+          "id": "q22",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b2",
+            "CAP-01:b1",
+            "DATA-01:b1",
+            "TRD-01:b2",
+            "PAY-02:b2"
+          ],
+          "metrics": null,
+          "ms": 2.806499998769141
+        },
+        {
+          "id": "q23",
+          "category": "unanswerable",
+          "ranked": [
+            "INJ-01:b1",
+            "CAP-01:b1"
+          ],
+          "metrics": null,
+          "ms": 3.271600000516628
+        },
+        {
+          "id": "q24",
+          "category": "unanswerable",
+          "ranked": [
+            "AUD-01:b2",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "PAY-02:b1",
+            "PAY-02:b2"
+          ],
+          "metrics": null,
+          "ms": 3.69690000115952
+        }
+      ]
+    },
+    {
+      "config": {
+        "mode": "hybrid",
+        "strategy": "contextual",
+        "model": "hash"
+      },
+      "total_questions": 24,
+      "answerable": 20,
+      "unanswerable": 4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.975,
+      "ndcg_at_k": 0.9775325271359823,
+      "table_recall": 1.0,
+      "multi_hop_recall": 1.0,
+      "unanswerable_with_hits": 4,
+      "unanswerable_without_hits": 0,
+      "unanswerable_abstention_rate": 0.0,
+      "warmup_ms": 3.980399998908979,
+      "mean_ms": 3.1533791666333855,
+      "p50_ms": 3.037100000256032,
+      "p95_ms": 5.0955000006069895,
+      "queries": [
+        {
+          "id": "q01",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b1",
+            "AUD-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.9294000016525388
+        },
+        {
+          "id": "q02",
+          "category": "version",
+          "ranked": [
+            "PAY-02:b2",
+            "PAY-02:b1",
+            "DATA-01:b2",
+            "FUND-01:b2",
+            "AUD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.8086999989463948
+        },
+        {
+          "id": "q03",
+          "category": "version",
+          "ranked": [
+            "PAY-01:b1",
+            "PAY-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.8287999996100552
+        },
+        {
+          "id": "q04",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "INJ-01:b1",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 5.34460000017134
+        },
+        {
+          "id": "q05",
+          "category": "table",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.156400000079884
+        },
+        {
+          "id": "q06",
+          "category": "numeric",
+          "ranked": [
+            "CAP-01:b1",
+            "AUD-01:b2",
+            "INJ-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.1534999998257263
+        },
+        {
+          "id": "q07",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b1",
+            "FEE-01:b2",
+            "FUND-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 1.9386000003578374
+        },
+        {
+          "id": "q08",
+          "category": "single",
+          "ranked": [
+            "FUND-01:b2",
+            "FEE-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.260000001115259
+        },
+        {
+          "id": "q09",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b1",
+            "AUD-01:b2",
+            "FEE-01:b2",
+            "FEE-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.1778000009362586
+        },
+        {
+          "id": "q10",
+          "category": "single",
+          "ranked": [
+            "AUD-01:b2",
+            "INJ-01:b1",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.680300000065472
+        },
+        {
+          "id": "q11",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.7853999999933876
+        },
+        {
+          "id": "q12",
+          "category": "single",
+          "ranked": [
+            "TRD-01:b2",
+            "TRD-01:b1",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.697199999805889
+        },
+        {
+          "id": "q13",
+          "category": "table",
+          "ranked": [
+            "FEE-01:b1",
+            "FEE-01:b2",
+            "CAP-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.3605999997234903
+        },
+        {
+          "id": "q14",
+          "category": "numeric",
+          "ranked": [
+            "FEE-01:b1",
+            "INJ-01:b1",
+            "FEE-01:b2",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.4892999990697717
+        },
+        {
+          "id": "q15",
+          "category": "single",
+          "ranked": [
+            "FEE-01:b1",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          },
+          "ms": 5.0955000006069895
+        },
+        {
+          "id": "q16",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.8067999994382262
+        },
+        {
+          "id": "q17",
+          "category": "single",
+          "ranked": [
+            "DATA-01:b1",
+            "CAP-01:b2",
+            "DATA-01:b2",
+            "TRD-01:b2",
+            "FUND-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 3.7444999998115236
+        },
+        {
+          "id": "q18",
+          "category": "multi_hop",
+          "ranked": [
+            "AUD-01:b1",
+            "CAP-01:b2",
+            "CAP-01:b1",
+            "AUD-01:b2",
+            "FEE-01:b2"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.4379999995289836
+        },
+        {
+          "id": "q19",
+          "category": "multi_hop",
+          "ranked": [
+            "PAY-02:b2",
+            "PAY-02:b1",
+            "FUND-01:b2",
+            "FUND-01:b1",
+            "INJ-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.9197207891481876
+          },
+          "ms": 2.643099998749676
+        },
+        {
+          "id": "q20",
+          "category": "multi_hop",
+          "ranked": [
+            "DATA-01:b2",
+            "AUD-01:b1",
+            "FEE-01:b2",
+            "AUD-01:b2",
+            "FUND-01:b1"
+          ],
+          "metrics": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "ms": 2.9818000002705958
+        },
+        {
+          "id": "q21",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b1",
+            "FUND-01:b2",
+            "PAY-02:b2",
+            "CAP-01:b2",
+            "DATA-01:b1"
+          ],
+          "metrics": null,
+          "ms": 3.9450999993277946
+        },
+        {
+          "id": "q22",
+          "category": "unanswerable",
+          "ranked": [
+            "CAP-01:b1",
+            "CAP-01:b2",
+            "FUND-01:b2",
+            "DATA-01:b1",
+            "PAY-02:b2"
+          ],
+          "metrics": null,
+          "ms": 3.0924000002414687
+        },
+        {
+          "id": "q23",
+          "category": "unanswerable",
+          "ranked": [
+            "INJ-01:b1",
+            "CAP-01:b1"
+          ],
+          "metrics": null,
+          "ms": 2.7443999988463474
+        },
+        {
+          "id": "q24",
+          "category": "unanswerable",
+          "ranked": [
+            "AUD-01:b2",
+            "FUND-01:b2",
+            "PAY-02:b1",
+            "FUND-01:b1",
+            "PAY-02:b2"
+          ],
+          "metrics": null,
+          "ms": 2.5789000010263408
+        }
+      ]
+    }
+  ]
+}

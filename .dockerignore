@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv/
+.git/
+.vscode/
+**/__pycache__/
+.pytest_cache/
+**/*.py[cod]
+**/*.db*
+
+data/raw/
+data/parsed/
+data/regulatory/
+models/
+

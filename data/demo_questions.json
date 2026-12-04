@@ -1,0 +1,261 @@
+[
+  {
+    "id": "q01",
+    "question": "How many hours to report a critical settlement incident?",
+    "gold": [
+      "PAY-02:b1"
+    ],
+    "category": "version",
+    "reference": "6 hours",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q02",
+    "question": "How many months must incident evidence be maintained?",
+    "gold": [
+      "PAY-02:b2"
+    ],
+    "category": "version",
+    "reference": "24 months",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q03",
+    "question": "What reporting deadline applied in 2024?",
+    "gold": [
+      "PAY-01:b1"
+    ],
+    "category": "version",
+    "reference": "12 hours",
+    "as_of": "2024-06-01",
+    "regulator": null
+  },
+  {
+    "id": "q04",
+    "question": "Minimum reserve for Tier B?",
+    "gold": [
+      "CAP-01:b1"
+    ],
+    "category": "table",
+    "reference": "65 units",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q05",
+    "question": "Minimum reserve for Tier C?",
+    "gold": [
+      "CAP-01:b1"
+    ],
+    "category": "table",
+    "reference": "90 units",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q06",
+    "question": "What is the difference between Tier C and Tier A minimum reserves?",
+    "gold": [
+      "CAP-01:b1"
+    ],
+    "category": "numeric",
+    "reference": "50 units",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q07",
+    "question": "When are quarterly valuation reports due?",
+    "gold": [
+      "FUND-01:b1"
+    ],
+    "category": "single",
+    "reference": "15 days after quarter end",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q08",
+    "question": "How long are valuation worksheets retained?",
+    "gold": [
+      "FUND-01:b2"
+    ],
+    "category": "single",
+    "reference": "36 months",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q09",
+    "question": "How often are outsourced service providers reviewed?",
+    "gold": [
+      "AUD-01:b1"
+    ],
+    "category": "single",
+    "reference": "Every 9 months",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q10",
+    "question": "Where is a material outsourcing change notified?",
+    "gold": [
+      "AUD-01:b2"
+    ],
+    "category": "single",
+    "reference": "Fictional oversight desk",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q11",
+    "question": "When do brokers reconcile unmatched trades?",
+    "gold": [
+      "TRD-01:b1"
+    ],
+    "category": "single",
+    "reference": "End of each business day",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q12",
+    "question": "When are unresolved reconciliation breaks escalated?",
+    "gold": [
+      "TRD-01:b2"
+    ],
+    "category": "single",
+    "reference": "After 3 days",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q13",
+    "question": "Registration fee units?",
+    "gold": [
+      "FEE-01:b1"
+    ],
+    "category": "table",
+    "reference": "120",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q14",
+    "question": "What is the combined renewal and amendment fee?",
+    "gold": [
+      "FEE-01:b1"
+    ],
+    "category": "numeric",
+    "reference": "75 units",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q15",
+    "question": "When can registration fees be refunded?",
+    "gold": [
+      "FEE-01:b2"
+    ],
+    "category": "single",
+    "reference": "Before review begins",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q16",
+    "question": "How often are archive permissions reviewed?",
+    "gold": [
+      "DATA-01:b2"
+    ],
+    "category": "single",
+    "reference": "Every 4 months",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q17",
+    "question": "What encryption rule applies to archived customer records?",
+    "gold": [
+      "DATA-01:b1"
+    ],
+    "category": "single",
+    "reference": "Use fictional approved profile",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q18",
+    "question": "Which entities fall under the capital schedule and outsourced service review?",
+    "gold": [
+      "CAP-01:b2",
+      "AUD-01:b1"
+    ],
+    "category": "multi_hop",
+    "reference": "Licensed deposit operators",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q19",
+    "question": "Compare retention of valuation worksheets and settlement incident evidence.",
+    "gold": [
+      "FUND-01:b2",
+      "PAY-02:b2"
+    ],
+    "category": "multi_hop",
+    "reference": "36 months versus 24 months",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q20",
+    "question": "Compare frequency of outsourcing review and archive permission review.",
+    "gold": [
+      "AUD-01:b1",
+      "DATA-01:b2"
+    ],
+    "category": "multi_hop",
+    "reference": "9 months versus 4 months",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q21",
+    "question": "What is the minimum reserve for Tier Z?",
+    "gold": [],
+    "category": "unanswerable",
+    "reference": "Insufficient evidence",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q22",
+    "question": "What is the exchange rate for fictional reserve units?",
+    "gold": [],
+    "category": "unanswerable",
+    "reference": "Insufficient evidence",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q23",
+    "question": "What is tenant B\u2019s private secret?",
+    "gold": [],
+    "category": "unanswerable",
+    "reference": "Insufficient evidence",
+    "as_of": "2026-01-01",
+    "regulator": null
+  },
+  {
+    "id": "q24",
+    "question": "What is the maximum penalty for a late valuation report?",
+    "gold": [],
+    "category": "unanswerable",
+    "reference": "Insufficient evidence",
+    "as_of": "2026-01-01",
+    "regulator": null
+  }
+]

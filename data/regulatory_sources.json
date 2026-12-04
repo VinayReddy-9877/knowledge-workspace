@@ -1,0 +1,74 @@
+[
+  {
+    "tenant": "regulatory-research",
+    "id": "RBI-2021-DPSC",
+    "title": "Master Direction on Digital Payment Security Controls",
+    "regulator": "RBI",
+    "issued": "2021-02-18",
+    "role": "all",
+    "supersedes": null,
+    "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12032",
+    "circular_number": "RBI/2020-21/74",
+    "pdf": "RBI-2021-DPSC.pdf"
+  },
+  {
+    "tenant": "regulatory-research",
+    "id": "RBI-2024-PSO",
+    "title": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators",
+    "regulator": "RBI",
+    "issued": "2024-07-30",
+    "role": "all",
+    "supersedes": null,
+    "source": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12715",
+    "circular_number": "RBI/DPSS/2024-25/123",
+    "pdf": "RBI-2024-PSO.pdf"
+  },
+  {
+    "tenant": "regulatory-research",
+    "id": "SEBI-2024-CSCRF",
+    "title": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+    "regulator": "SEBI",
+    "issued": "2024-08-20",
+    "role": "all",
+    "supersedes": null,
+    "source": "https://www.sebi.gov.in/legal/circulars/aug-2024/cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_85964.html",
+    "circular_number": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113",
+    "pdf": "SEBI-2024-CSCRF.pdf"
+  },
+  {
+    "tenant": "regulatory-research",
+    "id": "SEBI-2025-CLAR",
+    "title": "Clarifications to Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+    "regulator": "SEBI",
+    "issued": "2025-04-30",
+    "role": "all",
+    "supersedes": null,
+    "source": "https://www.sebi.gov.in/legal/circulars/apr-2025/clarifications-to-cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_93734.html",
+    "circular_number": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2025/60",
+    "pdf": "SEBI-2025-CLAR.pdf"
+  },
+  {
+    "tenant": "regulatory-research",
+    "id": "SEBI-2025-EXT",
+    "title": "Extension towards Adoption and Implementation of Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+    "regulator": "SEBI",
+    "issued": "2025-06-30",
+    "role": "all",
+    "supersedes": null,
+    "source": "https://www.sebi.gov.in/legal/circulars/jun-2025/extension-towards-adoption-and-implementation-of-cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_94902.html",
+    "circular_number": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2025/96",
+    "pdf": "SEBI-2025-EXT.pdf"
+  },
+  {
+    "tenant": "regulatory-research",
+    "id": "SEBI-2025-TECH",
+    "title": "Technical Clarifications to Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities (REs)",
+    "regulator": "SEBI",
+    "issued": "2025-08-28",
+    "role": "all",
+    "supersedes": null,
+    "source": "https://www.sebi.gov.in/legal/circulars/aug-2025/technical-clarifications-to-cybersecurity-and-cyber-resilience-framework-cscrf-for-sebi-regulated-entities-res-_96329.html",
+    "circular_number": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2025/119",
+    "pdf": "SEBI-2025-TECH.pdf"
+  }
+]
