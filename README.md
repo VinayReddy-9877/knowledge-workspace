@@ -57,6 +57,28 @@ The diagram shows the hybrid retrieval path. BM25-only and dense-only modes are 
 - **Answer generation:** Gemini receives authorized evidence only. Citation IDs are validated, and an optional second request checks support for each claim and returns source quotations. Failed generation or verification returns evidence rather than unsupported claims. The historical archive is restricted to evidence-only retrieval.
 - **Evaluation:** `eval/run.py` measures retrieval against labeled source blocks and saves results. The Streamlit evaluation page compares the saved synthetic reports separately from the active chat configuration.
 
+## Application screenshots
+
+Screenshots from the local Streamlit workspace using fictional demo documents.
+
+### Workspace login
+
+![Workspace login](screenshots/Login.png)
+
+### Document search interface
+
+![Document search interface](screenshots/Interface.png)
+
+### Retrieved evidence and response
+
+Evidence-only mode showing retrieved source blocks and query timings.
+
+![Retrieved evidence and response](screenshots/Response.png)
+
+### Document upload
+
+![Document upload](screenshots/Upload.png)
+
 ## Tech stack
 
 | Component | Technology |
@@ -250,9 +272,10 @@ A local isolated-container smoke test also passed using SQLite and the hash enco
 | `eval/` | Benchmark runner and synthetic results |
 | `data/` | Fictional fixtures and regulatory source catalog |
 | `tests/` | Automated regression tests |
+| `screenshots/` | Local application screenshots |
 
 ## Limitations
 
 This is a local portfolio implementation. API-key authentication and application-level access filtering do not establish production security or database-enforced row-level security. PostgreSQL uses exact vector ranking; large-scale approximate search performance has not been measured. The regulatory archive does not establish current compliance requirements. Previously displayed chat evidence can remain in active sessions after document deletion.
 
-The Docker image and in-process backend smoke test were validated locally with SQLite. PostgreSQL was tested separately on the host. The GitHub Actions workflow is configured but has not been executed remotely. No public deployment or production performance is claimed.
+The Docker image and in-process backend smoke test were validated locally with SQLite. PostgreSQL was tested separately on the host. The GitHub Actions workflow is configured; its final remote test result has not been verified. No public deployment or production performance is claimed.
